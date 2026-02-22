@@ -1,0 +1,8 @@
+BasedOnStyle: Chromium
+IndentWidth: 4
+ColumnLimit: 180
+PointerAlignment: Right
+AlignEscapedNewlines: Right
+AlignAfterOpenBracket: false
+Cpp11BracedListStyle: false
+NamespaceIndentation: All
